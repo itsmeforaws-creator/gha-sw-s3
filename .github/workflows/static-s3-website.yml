@@ -13,6 +13,6 @@ jobs:
           aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
           aws-region: us-east-1
       - name: print access key id and secret key
-        run: echo "key-id: ${{secrets.AWS_ACCESS_KEY_ID}} key: ${{secrets.AWS_SECRET_ACCESS_KEY}}"
+        run: echo "key-id ${{secrets.AWS_ACCESS_KEY_ID}}, key ${{secrets.AWS_SECRET_ACCESS_KEY}}"
        
         
