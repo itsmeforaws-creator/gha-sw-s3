@@ -15,6 +15,9 @@ jobs:
       - name: print access key id and secret key
         run: echo "key-id ${{secrets.AWS_ACCESS_KEY_ID}}, key ${{secrets.AWS_SECRET_ACCESS_KEY}}"
       - name: copy index.html file to s3
-        run: aws s3 cp index.html s3://gk-gha-static-website/
+        run:  |
+          aws s3 sync . s3://gk-gha-static-website \
+            --exclude "*" \
+            --include "*.html" \
        
         
